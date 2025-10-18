@@ -1,0 +1,25 @@
+9.2,1,0,1000,(untitled)
+"POM for Windows 5.2 Build 0.121 Taylor edition 12"
+1,2,0,0,0,0,0
+0,1,0,0,1,0,0
+2,False,0,0,0,0,0,0
+4,4
+""
+"ProyectoA"
+"ProyectoB"
+"ProyectoC"
+"Machine 4"
+""
+"Equipo1"
+"Equipo2"
+"Equipo3"
+"Job 4"
+4
+dummy, 0, 0, 0, 0, 0,
+Equipo1, 0, 11, 14, 6, 1,
+Equipo2, 0, 8, 10, 7, 1,
+Equipo3, 0, 9, 12, 8, 1,
+Job 4, 0, 1, 1, 1, 1,
+-1, -1
+done
+""
